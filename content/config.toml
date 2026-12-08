@@ -8,8 +8,7 @@ last_updated = "December 7, 2026"
 name = "Yuxuan Li"
 title = "Undergraduate Student"
 institution = "University of Washington"
-# TODO: replace with your photo, e.g. put public/avatar.jpg here and set avatar = "/avatar.jpg"
-avatar = "/avatar-placeholder.svg"
+avatar = "/avatar.png"
 
 [social]
 # Contact information. An empty string hides the icon.
