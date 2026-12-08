@@ -20,8 +20,7 @@ email = ""
 # TODO: Google Scholar profile URL
 google_scholar = ""
 github = "https://github.com/H1234L1"
-# TODO: LinkedIn profile URL
-linkedin = ""
+linkedin = "https://www.linkedin.com/in/yuxuanli4009/"
 
 [features]
 # Show a like button on the about page
