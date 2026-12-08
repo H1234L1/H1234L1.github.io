@@ -1,4 +1,4 @@
-*TODO: add a link to the CV PDF (put the file at public/cv.pdf and link it as [Download CV (PDF)](/cv.pdf)).*
+*TODO: add a link to the CV PDF (put the file at `public/cv.pdf`, then replace this line with `[Download CV (PDF)](/cv.pdf)`).*
 
 ## Education
 
