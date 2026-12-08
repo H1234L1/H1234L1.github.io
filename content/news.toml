@@ -1,7 +1,8 @@
 [[news]]
-date = "2025-11"
-content = "Our work has been accepted by a prestigious journal 🎉"
+date = "2026-10"
+content = "Joined RAVIN Lab at UW CSE"
 
-[[news]]
-date = "2025-09"
-content = "Starting my PhD at the University of Example"
+# TODO: add more news items (newest first), e.g.
+# [[news]]
+# date = "YYYY-MM"
+# content = "..."

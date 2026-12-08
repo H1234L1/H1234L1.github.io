@@ -1,5 +1,1 @@
-I am a PhD student at the School of Science, University of Example, advised by [Prof. Advisor One](https://example.com) and [Dr. Advisor Two](https://example.com).
-
-Prior to this, I obtained a BSc degree with First Class Honours in Natural Science from the University of Example.
-
-My current research focuses on investigating the mathematical principles of natural philosophy.
+I am a first-year undergraduate at the University of Washington and plan to apply to the Allen School's Computer Science major. In October 2026 I joined the RAVIN Lab at UW CSE, where I work with my PhD mentor Weikai Huang. My interests are in embodied AI and humanoid robots, especially cross-embodiment motion tracking, robot perception, and robot learning. In the long term, I plan to pursue a PhD in robotics.

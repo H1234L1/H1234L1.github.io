@@ -1,40 +1,40 @@
 [site]
-title = "Jiale Liu"
-description = "PhD student at the University of Example."
+title = "Yuxuan Li"
+description = "Personal website of Yuxuan Li, undergraduate student at the University of Washington."
 favicon = "/favicon.svg"
-last_updated = "November 18, 2025"
+last_updated = "December 7, 2026"
 
 [author]
-name = "Jiale Liu"
-title = "PhD Student"
-institution = "University of Example"
-avatar = "/bio.jpg"
+name = "Yuxuan Li"
+title = "Undergraduate Student"
+institution = "University of Washington"
+# TODO: replace with your photo, e.g. put public/avatar.jpg here and set avatar = "/avatar.jpg"
+avatar = "/avatar-placeholder.svg"
 
 [social]
-# Contact information (leave blank or delete to hide)
+# Contact information. An empty string hides the icon.
 
-email = "john.doe@example.com"
-location = "City, Country"
-location_url = "https://maps.google.com"
-location_details = [
-  "Room 123, Science Building,",
-  "University Avenue, City, Country"
-]
-google_scholar = "https://scholar.google.com"
-orcid = "https://orcid.org"
-github = "https://github.com"
-linkedin = "https://linkedin.com"
+# TODO: email
+email = ""
+# TODO: location (optional), e.g. location = "...", location_url = "...", location_details = ["...", "..."]
+# TODO: Google Scholar profile URL
+google_scholar = ""
+github = "https://github.com/H1234L1"
+# TODO: LinkedIn profile URL
+linkedin = ""
 
 [features]
 # Show a like button on the about page
-enable_likes = true
+enable_likes = false
 
 # Display all subpages on a single page
 enable_one_page_mode = false
 
 [i18n]
+# Multi-language support is kept but only English is active for now.
+# To add Chinese later: fill in content_zh/, set locales = ["en", "zh"] and switcher = true.
 enabled = true
-locales = ["zh", "en"]
+locales = ["en"]
 default_locale = "en"
 # "auto" means the locale will be determined by the browser's language setting, "fixed" means the locale will be fixed to the default locale (but can be switched still, if you want to disable, set "enable=false")
 mode = "auto"
@@ -42,7 +42,7 @@ fixed_locale = "en"
 # If true, PRISM will remember user's language preference in browser's localStorage
 persist = true
 # Show a language switcher on the top right corner
-switcher = true
+switcher = false
 
 [i18n.labels]
 zh = "中文"
@@ -61,22 +61,10 @@ target = "publications"
 href = "/publications"
 
 [[navigation]]
-title = "Teaching"
+title = "Projects"
 type = "page"
-target = "teaching"
-href = "/teaching"
-
-[[navigation]]
-title = "Awards"
-type = "page"
-target = "awards"
-href = "/awards"
-
-[[navigation]]
-title = "Services"
-type = "page"
-target = "services"
-href = "/services"
+target = "projects"
+href = "/projects"
 
 [[navigation]]
 title = "CV"

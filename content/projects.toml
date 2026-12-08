@@ -1,0 +1,24 @@
+type = "card"
+title = "Projects"
+description = "TODO: one-line description of this page."
+
+# Each [[items]] is one card. Optional fields: subtitle, date, tags, link, image.
+# content supports Markdown.
+
+[[items]]
+title = "TODO: Project title"
+subtitle = "TODO: Lab / course / personal"
+date = "TODO: YYYY"
+content = "TODO: 1–2 sentence description of the project."
+
+[[items]]
+title = "TODO: Project title"
+subtitle = "TODO: Lab / course / personal"
+date = "TODO: YYYY"
+content = "TODO: 1–2 sentence description of the project."
+
+[[items]]
+title = "TODO: Project title"
+subtitle = "TODO: Lab / course / personal"
+date = "TODO: YYYY"
+content = "TODO: 1–2 sentence description of the project."
