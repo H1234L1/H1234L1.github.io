@@ -6,16 +6,16 @@ description = "TODO: one-line description of this page."
 # content supports Markdown.
 
 [[items]]
-title = "TODO: Project title"
-subtitle = "TODO: Lab / course / personal"
+title = "3D Hand-Tracking Control"
+subtitle = "TODO: personal / course project"
 date = "TODO: YYYY"
-content = "TODO: 1–2 sentence description of the project."
-
-[[items]]
-title = "TODO: Project title"
-subtitle = "TODO: Lab / course / personal"
-date = "TODO: YYYY"
-content = "TODO: 1–2 sentence description of the project."
+content = """
+- Built a real-time camera-based hand-tracking pipeline that detects hands, extracts hand landmarks, recognizes gestures, and converts visual input into computer-control commands.
+- Implemented 2 hand gestures across 5 application contexts, enabling 10 context-aware commands for browsing, media control, presentations, and document navigation.
+- Reduced false detections and gesture jitter through filtering and temporal smoothing.
+"""
+tags = ["Python", "TensorFlow", "OpenCV"]
+# TODO: link = "https://github.com/H1234L1/..."
 
 [[items]]
 title = "TODO: Project title"

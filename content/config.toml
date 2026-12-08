@@ -14,9 +14,9 @@ avatar = "/avatar-placeholder.svg"
 [social]
 # Contact information. An empty string hides the icon.
 
-# TODO: email
-email = ""
-# TODO: location (optional), e.g. location = "...", location_url = "...", location_details = ["...", "..."]
+email = "yuxuan9@uw.edu"
+location = "Seattle, WA"
+location_details = ["Seattle, Washington, United States"]
 # TODO: Google Scholar profile URL
 google_scholar = ""
 github = "https://github.com/H1234L1"
