@@ -2,12 +2,12 @@
 
 ## Education
 
-**University of Washington**, Undergraduate (intended major: Computer Science, Allen School), *TODO: start year – TODO: expected graduation*
+**University of Washington**, Undergraduate (intended major: Computer Science, Allen School), *2026 – 2029 (expected)*
 - TODO: relevant coursework / GPA / honors
 
 ## Research Experience
 
-**Undergraduate Research Assistant**, RAVIN Lab, Paul G. Allen School of Computer Science & Engineering, University of Washington
+**Undergraduate Research Assistant**, RAIVN Lab, Paul G. Allen School of Computer Science & Engineering, University of Washington
 *Oct 2026 – Present · Seattle, WA*
 - PhD mentor: Weikai Huang
 - Researching embodied AI and humanoid robotics, focusing on cross-embodiment generalization, motion tracking, and learning-based control.
